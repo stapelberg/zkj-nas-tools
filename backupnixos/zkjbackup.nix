@@ -173,14 +173,6 @@ in
   ];
 
   config.programs.ssh.knownHosts = lib.mkAfter {
-    "storage2-rsa" = {
-      hostNames = [
-        "10.0.0.252"
-        "2a02:168:4a00:0:10::252"
-      ];
-      publicKey = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCxbdL6enfSoD9Uv++PxpUaM6bh0GOW4pdAR5qQwnChXrGTuyD1AdX9ZoJT3Ko9tucUAlIOQST5Ztwu9EJp42qpzxJRptdfCZThONvIQ8Kjry/fbyEAVkPd4JT+bVXnnavcTKo68+Oh0LTWcQnM4UN6QqyF0DS/ywWron6m9u/T6uNzZNqCmMdKzZOVw1Ajv4hXOq0sqF2A3fxuq+usZg6w16Njl41O8do5t61ru3yzJ/tfDbmyPzXmTgCpR0ng0frR/rmnuFtkrL3jmHhINeApgAgNRsWmDw2289nwdaQqmB1GFV9Bgi12NbLFo6457zaNu2vbcQ/df24Qds4jwudYmpsXcTl1HMGHtvNZNvn0oC0QGY+nPYr8mm0MkJqv836E6nF0JA1AnPqBCZyoUtm4LThIuKuM2v+jKZdlynN1F9/ZFp1MrV5/H/SXBvOTl08SJbvz2pgi/wPNVKSW1JozNznaLq0ignfuRNDxoTIidJCsTvRIAJchoVE/eZcNFvE=";
-    };
-
     "storage2-ed25519" = {
       hostNames = [
         "10.0.0.252"
@@ -197,12 +189,5 @@ in
       publicKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINHmcUsv4xYAu6oBCoP5904xqx8X1Qi6W1XNRKBK3AF8";
     };
 
-    "storage3-rsa" = {
-      hostNames = [
-        "10.0.0.253"
-        "2a02:168:4a00:0:10::253"
-      ];
-      publicKey = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDS+R0Jfq1ybrb0fQYXsyKYaJEbxgl8yFRK4J+uPTkqUoqcbLNwzbLC4/1KWLbzRxexltCmkFb3P9QonckXBUE0SIs9zwhlnRhquQwF1adyQ4veN69PiZ5eNHdeT0R1fyimPMdBlutOtnupunM23EVfUyn7dusuyl3WM+aASjnMgHHamd+9RykCW5UlJH21AuT6tJc1Gt2qa6FMlusZcbYP9WZ0gDSCK9dig01+p7Tfn0OQpWExhiRJRr/tiRkeHUtQCIrZaMffZgy/0j6wcNVqF2cG1dp4NCvn1LFuI9TWVOriwFC03iukJ/SNyMpjIu+yu1lAL/wJrH3eld66/dAHz3In/hU8okSS9sE3Unii6HfHBzeCvfkzxLCif6n+23ZxHuVCrsKyVuOhlPLhF7bZvpxNaCEOvRzSzc0w9Z9AE8V5KESb9KBn8Jq7UlwwaOQdVL1CJEDhJtlIYkJ8Jfk6myPIA/UisuBwR0gyaR0uG5KrT7GSMIVjPmR0jave2ftLxwxn5LtmbOiWnTWawWPod8u0WEqK8g5AuMLX4TzX+9dEt+u0eLGXIKIH6A26VXgpQkphnz7EbIaWtT5RVssAGK0PmA3T6WuOfUJj1OmKeL+OBv2vVC0M4tc2xVjyC7hoLW6+QKpgxwrY1sqBQv0Fmh+RvM8eRrORQdHdHaJN2Q==";
-    };
   };
 }
