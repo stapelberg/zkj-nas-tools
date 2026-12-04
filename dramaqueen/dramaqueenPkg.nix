@@ -9,5 +9,5 @@ pkgs.buildGoModule {
 
   src = ./..;
 
-  vendorHash = "sha256-NIL428MGhHNwJJSBXj8fIvjQb/x4A6YG50N9pIMDUjY=";
+  vendorHash = "sha256-F83GlwRguEQ2qFW4O02d7F+PzSIaaya0pcXHNOH8HtQ=";
 }
