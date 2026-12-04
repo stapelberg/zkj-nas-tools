@@ -1,6 +1,6 @@
 module github.com/stapelberg/zkj-nas-tools
 
-go 1.26.0
+go 1.27.0
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
@@ -15,7 +15,7 @@ require (
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/spf13/cobra v1.10.2
 	github.com/stapelberg/rsyncprom v0.0.0-20250422200558-bdccb43ba43b
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.59.1-0.20261204172314-69497d362ebc
 	golang.org/x/net v0.63.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/sys v0.50.0 // indirect
